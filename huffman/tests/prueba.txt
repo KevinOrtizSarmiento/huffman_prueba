@@ -1,0 +1,3 @@
+Hola Mundo! Esta es una prueba del compresor Huffman.
+El algoritmo de Huffman asigna codigos mas cortos a los caracteres mas frecuentes.
+Estructura de Datos - Universidad
